@@ -1,0 +1,25 @@
+Twiggy Genie — latest local verification snapshot
+
+Sample intents: 40
+Task checks passed: 40/40 (100%)
+Detected constraint violations: 0
+Average backend tool calls per intent: 6.62
+Average response latency in the in-process REST harness: 0.213 seconds
+Mode: deterministic rules
+Estimated external LLM API cost: ₹0
+
+Focused integration checks:
+- Multi-turn dish search, first recommendation selection and add-to-cart: PASS
+- “Make it two” quantity update: PASS
+- Additional recommendations without repeating old recommendation cards: PASS
+- Multiple dishes in the same restaurant cart and automatic total updates: PASS
+- Checkout preview and explicit YES confirmation: PASS
+- High-value order requires an additional YES confirmation: PASS
+- Order history, track latest order and cart clearing after placement: PASS
+- User-to-user cart isolation: PASS
+- Allergy clarification, allergy persistence and safe catalog filtering: PASS
+- Nine bundled local food images served successfully: PASS
+- Python compilation and frontend JavaScript syntax: PASS
+
+Note: MCP SDK client smoke test is not marked as run in the package build environment because the MCP SDK was not installed there. Run `python smoke.py` locally after `pip install -r requirements.txt`.
+Latency depends on the user's machine and should be re-measured with `python eval/run.py`.
